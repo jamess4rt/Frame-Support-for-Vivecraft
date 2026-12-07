@@ -1,0 +1,22 @@
+Frame Support for Vivecraft
+Copyright (C) 2026 James Leuchart (@jamess4rt)
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License version 3 as published by the Free Software Foundation (LICENSE).
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Additional terms under section 7 of the GNU General Public License version 3:
+
+1. Section 7(b): the author attribution "James Leuchart (@jamess4rt)" must be preserved in this file, in the source
+   code and in the author field of the mod metadata (fabric.mod.json, META-INF/mods.toml,
+   META-INF/neoforge.mods.toml) of every copy and modified version.
+2. Section 7(c): modified versions must be marked in reasonable ways as different from the original version, and the
+   origin of the material must not be misrepresented: a modified version must not be presented as the original.
+3. Section 7(e): no rights are granted under trademark law to the name "Frame Support for Vivecraft" or to its icon.
+   A modified version that is distributed uses a different name and icon.
+
+Bundled third-party components keep their own licenses:
+- natives/linux-arm64/liblwjgl_openvr.so: LWJGL, BSD 3-Clause (META-INF/licenses/LWJGL-LICENSE.md)
+- natives/linux-arm64/libopenvr_api.so: Valve OpenVR SDK, BSD 3-Clause (META-INF/licenses/OpenVR-LICENSE.txt)

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "frame_support_vivecraft",
+  "version": "${version}",
+  "name": "Frame Support for Vivecraft",
+  "description": "${summary}",
+  "authors": ["James Leuchart (@jamess4rt)"],
+  "license": "GPL-3.0-only",
+  "icon": "frame_support_vivecraft_icon.png",
+  "contact": {
+    "homepage": "${sourceUrl}",
+    "sources": "${sourceUrl}",
+    "issues": "${sourceUrl}/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "${discordUrl}",
+        "modmenu.kofi": "${kofiUrl}"
+      }
+    }
+  },
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": ["io.github.jamess4rt.framesupport.fabric.FrameSupportFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.1"
+  }
+}

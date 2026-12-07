@@ -1,0 +1,19 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "GPL-3.0-only"
+issueTrackerURL = "${sourceUrl}/issues"
+
+[[mods]]
+modId = "frame_support_vivecraft"
+version = "${version}"
+displayName = "Frame Support for Vivecraft"
+authors = "James Leuchart (@jamess4rt)"
+description = '''${description}'''
+displayURL = "${sourceUrl}"
+logoFile = "frame_support_vivecraft_icon.png"
+logoBlur = false
+displayTest = "IGNORE_ALL_VERSION"
+
+[modproperties.modmenu]
+sources = "${sourceUrl}"
+links = ["Discord=${discordUrl}", "Ko-fi=${kofiUrl}"]
